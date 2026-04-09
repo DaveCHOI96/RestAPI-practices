@@ -1,2 +1,2 @@
 # RestAPI-practices
-RestAPI 연습하
+RestAPI 연습하기
